@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4a6ubq2esxrb"
-path="res://.godot/imported/down_arrow.png-01d8a3bc0924afc38a1f711b784144e8.ctex"
+path="res://.godot/imported/down_arrow.png-f577c16ce8121773cfbb858d7746ad54.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_ap/ui/themes/graphics/down_arrow.png"
-dest_files=["res://.godot/imported/down_arrow.png-01d8a3bc0924afc38a1f711b784144e8.ctex"]
+source_file="res://mods-unpacked/PlatanoBailando-MagicAP/extensions/godot-ap/godot_ap/ui/themes/graphics/down_arrow.png"
+dest_files=["res://.godot/imported/down_arrow.png-f577c16ce8121773cfbb858d7746ad54.ctex"]
 
 [params]
 

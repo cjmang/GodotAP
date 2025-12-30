@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cp4hog7geu8w7"
-path="res://.godot/imported/down_selector.png-4136876a0f7d1d8d2a4bc32eb801d992.ctex"
+path="res://.godot/imported/down_selector.png-efb06d7ea79ade319a4472b0633e6661.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_ap/ui/themes/graphics/down_selector.png"
-dest_files=["res://.godot/imported/down_selector.png-4136876a0f7d1d8d2a4bc32eb801d992.ctex"]
+source_file="res://mods-unpacked/PlatanoBailando-MagicAP/extensions/godot-ap/godot_ap/ui/themes/graphics/down_selector.png"
+dest_files=["res://.godot/imported/down_selector.png-efb06d7ea79ade319a4472b0633e6661.ctex"]
 
 [params]
 

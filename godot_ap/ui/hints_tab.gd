@@ -15,18 +15,24 @@ const ITEMS_PROG := "[Progression]"
 const ITEMS_USEFUL := "[Useful]"
 const ITEMS_TRAP := "[Trap]"
 const ITEMS_FILLER := "[Filler]"
-var status_filters: Dictionary[Variant, bool] = {
+# var status_filters: Dictionary[Variant, bool] = {
+var status_filters: Dictionary = {
 	FORCE_ALL: false,
 	NetworkHint.Status.FOUND: false,
 }
-var recv_filters: Dictionary[String, bool] = {}
-var finding_filters: Dictionary[String, bool] = {}
-var item_filters: Dictionary[String, bool] = {}
-var loc_filters: Dictionary[String, bool] = {}
+# var recv_filters: Dictionary[String, bool] = {}
+# var finding_filters: Dictionary[String, bool] = {}
+# var item_filters: Dictionary[String, bool] = {}
+# var loc_filters: Dictionary[String, bool] = {}
+var recv_filters: Dictionary = {}
+var finding_filters: Dictionary = {}
+var item_filters: Dictionary = {}
+var loc_filters: Dictionary = {}
 
 var old_status_system := false
 
-var _sort_index_data: Dictionary[NetworkHint, int] = {}
+# var _sort_index_data: Dictionary[NetworkHint, int] = {}
+var _sort_index_data: Dictionary = {}
 func sort_by_dest(a: NetworkHint, b: NetworkHint) -> int:
 	return (Archipelago.conn.get_player_name(a.item.dest_player_id).nocasecmp_to(
 		Archipelago.conn.get_player_name(b.item.dest_player_id)))
@@ -249,10 +255,10 @@ func refresh_hints():
 	hint_console.queue_redraw()
 
 func filter_allow(hint: NetworkHint) -> bool:
-	var recv_name := Archipelago.conn.get_player_name(hint.item.dest_player_id, false)
+	var recv_name:String = Archipelago.conn.get_player_name(hint.item.dest_player_id, false)
 	var item_name := hint.item.get_name()
-	var find_name := Archipelago.conn.get_player_name(hint.item.src_player_id, false)
-	var loc_name := Archipelago.conn.get_gamedata_for_player(hint.item.src_player_id).get_loc_name(hint.item.loc_id)
+	var find_name:String = Archipelago.conn.get_player_name(hint.item.src_player_id, false)
+	var loc_name:DataCache = Archipelago.conn.get_gamedata_for_player(hint.item.src_player_id).get_loc_name(hint.item.loc_id)
 	#region Add filters if missing
 	if not recv_filters.has(recv_name):
 		recv_filters[recv_name] = true

@@ -10,7 +10,8 @@ enum Status {
 	NOT_FOUND = -1, # Compat, can probaly remove soon
 }
 
-static var status_names: Dictionary[Status, String] = {
+# static var status_names: Dictionary[Status, String] = {
+static var status_names: Dictionary = {
 	Status.FOUND: "Found",
 	Status.UNSPECIFIED: "Unspecified",
 	Status.NON_PRIORITY: "No Priority",
@@ -18,7 +19,8 @@ static var status_names: Dictionary[Status, String] = {
 	Status.PRIORITY: "Priority",
 	Status.NOT_FOUND: "Not Found",
 }
-static var status_colors: Dictionary[Status, AP.RichColor] = {
+# static var status_colors: Dictionary[Status, AP.RichColor] = {
+static var status_colors: Dictionary = {
 	Status.FOUND: AP.RichColor.GREEN,
 	Status.UNSPECIFIED: AP.RichColor.NIL,
 	Status.NON_PRIORITY: AP.RichColor.SLATEBLUE,

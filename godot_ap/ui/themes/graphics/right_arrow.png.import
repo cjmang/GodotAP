@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkernnjnrugrh"
-path="res://.godot/imported/right_arrow.png-caa87e3a9fe87c1f8dc5c23fbddd5cf6.ctex"
+path="res://.godot/imported/right_arrow.png-f95e1bc30e6dba5d40f1a1b4217cf68f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_ap/ui/themes/graphics/right_arrow.png"
-dest_files=["res://.godot/imported/right_arrow.png-caa87e3a9fe87c1f8dc5c23fbddd5cf6.ctex"]
+source_file="res://mods-unpacked/PlatanoBailando-MagicAP/extensions/godot-ap/godot_ap/ui/themes/graphics/right_arrow.png"
+dest_files=["res://.godot/imported/right_arrow.png-f95e1bc30e6dba5d40f1a1b4217cf68f.ctex"]
 
 [params]
 

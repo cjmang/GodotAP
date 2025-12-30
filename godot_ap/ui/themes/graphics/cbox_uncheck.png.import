@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1jakuiicisq8"
-path="res://.godot/imported/cbox_uncheck.png-64ded15d3bd59a641a33547d9ddeca6e.ctex"
+path="res://.godot/imported/cbox_uncheck.png-7806d3191be121c730cf5cd682b69e93.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_ap/ui/themes/graphics/cbox_uncheck.png"
-dest_files=["res://.godot/imported/cbox_uncheck.png-64ded15d3bd59a641a33547d9ddeca6e.ctex"]
+source_file="res://mods-unpacked/PlatanoBailando-MagicAP/extensions/godot-ap/godot_ap/ui/themes/graphics/cbox_uncheck.png"
+dest_files=["res://.godot/imported/cbox_uncheck.png-7806d3191be121c730cf5cd682b69e93.ctex"]
 
 [params]
 

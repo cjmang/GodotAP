@@ -118,7 +118,8 @@ enum SpecialColor {
 	LOCATION, UI_MESSAGE, DEBUG,
 }
 
-const _special_colors: Dictionary[SpecialColor, RichColor] = {
+# const _special_colors: Dictionary[SpecialColor, RichColor] = {
+const _special_colors: Dictionary = {
 	SpecialColor.ANY_PLAYER: RichColor.YELLOW,
 	SpecialColor.OWN_PLAYER: RichColor.MAGENTA,
 	SpecialColor.ITEM_PROG: RichColor.PLUM,
@@ -582,7 +583,8 @@ func _cache_datapacks() -> void:
 	cachefile.store_var(datapack_cache, true)
 	cachefile.close()
 
-static var _data_caches: Dictionary[String, DataCache] = {}
+#static var _data_caches: Dictionary[String, DataCache] = {}
+static var _data_caches: Dictionary = {}
 ## Returns a DataCache for the specified game. If it cannot be found, returns an empty (invalid) DataCache, which can still be used, albeit it will not have the desired data within.
 static func get_datacache(game: String) -> DataCache:
 	var ret: DataCache = _data_caches.get(game)

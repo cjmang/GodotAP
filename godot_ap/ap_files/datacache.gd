@@ -1,7 +1,9 @@
 class_name DataCache
 
-var item_name_to_id: Dictionary[String, int] = {}
-var location_name_to_id: Dictionary[String, int] = {}
+#var item_name_to_id: Dictionary[String, int] = {}
+var item_name_to_id: Dictionary = {}
+#var location_name_to_id: Dictionary[String, int] = {}
+var location_name_to_id: Dictionary = {}
 var checksum: String = ""
 
 static func from(data: Dictionary) -> DataCache:

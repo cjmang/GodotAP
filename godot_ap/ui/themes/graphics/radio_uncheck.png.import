@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2p38ss6caiy"
-path="res://.godot/imported/radio_uncheck.png-bf8fcb5e42648eb115e08d4eb8b70fb2.ctex"
+path="res://.godot/imported/radio_uncheck.png-0d7dc9ac9dcdc93d5264941e733f43d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_ap/ui/themes/graphics/radio_uncheck.png"
-dest_files=["res://.godot/imported/radio_uncheck.png-bf8fcb5e42648eb115e08d4eb8b70fb2.ctex"]
+source_file="res://mods-unpacked/PlatanoBailando-MagicAP/extensions/godot-ap/godot_ap/ui/themes/graphics/radio_uncheck.png"
+dest_files=["res://.godot/imported/radio_uncheck.png-0d7dc9ac9dcdc93d5264941e733f43d7.ctex"]
 
 [params]
 
